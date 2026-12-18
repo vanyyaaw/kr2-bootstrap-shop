@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Заявка. Учебный магазин чая и чайной посуды.">
+  <title>Заявка — Чайная лавка</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <header class="sticky-top border-bottom">
+    <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><span class="brand-mark" aria-hidden="true">茶</span> ЧАЙНАЯ ЛАВКА</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-md-3">
+              <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+              <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+              <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+              <li class="nav-item"><a class="nav-link active" href="order.html" aria-current="page">Заявка</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="flex-grow-1">
+    <div class="container py-4">
+      <nav aria-label="Хлебные крошки"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Главная</a></li><li class="breadcrumb-item active" aria-current="page">Оформление заявки</li></ol></nav>
+      <h1 class="display-5 fw-bold">Оформление заявки</h1>
+      <p class="lead text-body-secondary">Выберите товар и заполните контактные данные.</p>
+      <div class="row g-4 mt-2">
+        <div class="col-12 col-lg-8">
+          <form class="card" action="submitted.html" method="get" autocomplete="off">
+            <div class="card-body p-3 p-md-4">
+              <div class="alert alert-info" role="alert">Учебная форма. Используйте вымышленные контакты.</div>
+              <div class="row g-3">
+                <div class="col-12"><label for="customer-name" class="form-label">Имя</label><input id="customer-name" name="name" class="form-control" placeholder="Например, Анна" required></div>
+                <div class="col-12 col-md-6"><label for="email" class="form-label">E-mail</label><input id="email" name="email" type="email" class="form-control" placeholder="demo@example.com" required></div>
+                <div class="col-12 col-md-6"><label for="phone" class="form-label">Телефон</label><div class="input-group"><span class="input-group-text" id="phone-prefix">+7</span><input id="phone" name="phone" class="form-control" type="tel" aria-describedby="phone-prefix" placeholder="900 000-00-00" required></div></div>
+                <div class="col-12"><label for="tea" class="form-label">Товар</label><select id="tea" class="form-select" name="tea" required><option value="" selected>Выберите товар</option><option value="longjing">Лунцзин</option>
+<option value="dahongpao">Да Хун Пао</option>
+<option value="puer">Шу Пуэр</option>
+<option value="matcha">Матча</option>
+<option value="darjeeling">Дарджилинг</option>
+<option value="silver-needle">Бай Хао Инь Чжэнь</option>
+<option value="jasmine">Моли Хуа Ча</option>
+<option value="tieguanyin">Те Гуань Инь</option>
+<option value="dianhong">Дянь Хун</option>
+<option value="rougui">Жоу Гуй</option>
+<option value="sencha">Сэнтя</option>
+<option value="assam">Ассам</option>
+<option value="sheng">Шэн Пуэр</option>
+<option value="white-peony">Бай Му Дань</option>
+<option value="yixing">Исинский чайник</option>
+<option value="gaiwan">Фарфоровая гайвань</option>
+<option value="cups">Пиалы из селадона</option></select></div>
+                <div class="col-12"><label for="comment" class="form-label">Комментарий</label><textarea id="comment" name="comment" class="form-control" rows="4" placeholder="Уточнения к заявке"></textarea></div>
+                <div class="col-12"><div class="form-check"><input id="consent" name="consent" type="checkbox" class="form-check-input" required><label for="consent" class="form-check-label">Согласен на обработку данных в рамках учебной заявки</label></div></div>
+                <div class="col-12 d-flex flex-wrap gap-2"><button type="submit" class="btn btn-primary">Отправить заявку</button><button type="button" class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#orderModal">Условия заявки</button></div>
+              </div>
+            </div>
+          </form>
+        </div>
+        <aside class="col-12 col-lg-4">
+          <div class="card"><div class="card-body"><h2 class="h5">Что будет дальше</h2><p class="text-body-secondary">Браузер проверит поля и откроет страницу подтверждения учебной заявки.</p><a href="index.html#faq">Частые вопросы</a></div></div>
+        </aside>
+      </div>
+    </div>
+    <div class="modal fade" id="orderModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header"><h2 class="modal-title fs-5" id="modalTitle">Условия заявки</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button></div>
+          <div class="modal-body">Используйте вымышленные данные. Учебная заявка не оформляет реальную покупку.</div>
+          <div class="modal-footer"><button type="button" class="btn btn-primary" data-bs-dismiss="modal">Понятно</button></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="border-top py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <a class="navbar-brand" href="index.html">ЧАЙНАЯ ЛАВКА</a>
+      <nav class="d-flex flex-wrap gap-3" aria-label="Дополнительные ссылки">
+        <a href="index.html#faq">Частые вопросы</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <small class="text-body-secondary">Учебный магазин · КР № 2</small>
+    </div>
+  </footer>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

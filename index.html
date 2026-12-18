@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Чай со своим характером. Учебный магазин чая и чайной посуды.">
+  <title>Чай со своим характером — Чайная лавка</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <header class="sticky-top border-bottom">
+    <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><span class="brand-mark" aria-hidden="true">茶</span> ЧАЙНАЯ ЛАВКА</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-md-3">
+              <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Главная</a></li>
+              <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+              <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+              <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="flex-grow-1">
+    <section class="container py-4 py-lg-5">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-12 col-lg-6">
+          <span class="badge rounded-pill border border-secondary text-primary mb-3">КИТАЙ · ЯПОНИЯ · ИНДИЯ</span>
+          <h1 class="display-2 fw-bold hero-title">Чай со своим <span class="text-primary">характером.</span></h1>
+          <p class="lead text-body-secondary my-4">Листовой чай и чайная посуда. От свежего лунцзина до глубокого шу пуэра.</p>
+          <div class="d-flex flex-wrap gap-2"><a class="btn btn-primary btn-lg" href="catalog.html">Смотреть каталог</a><a class="btn btn-outline-primary btn-lg" href="#popular">Популярные сорта</a></div>
+        </div>
+        <div class="col-12 col-lg-6"><img src="images/hero.webp" alt="Керамический чайник и чашка золотистого чая" width="512" height="512" class="img-fluid w-100 hero-image rounded-4"></div>
+      </div>
+    </section>
+    <section class="container mb-5" id="advantages" aria-label="Преимущества">
+      <div class="row g-3">
+        <div class="col-12 col-md-4"><div class="card h-100"><div class="card-body"><h2 class="h5">Понятное происхождение</h2><p class="text-body-secondary mb-0">Страна и регион на каждой карточке.</p></div></div></div>
+        <div class="col-12 col-md-4"><div class="card h-100"><div class="card-body"><h2 class="h5">Фасовка по 50 г</h2><p class="text-body-secondary mb-0">Удобно знакомиться с разными сортами.</p></div></div></div>
+        <div class="col-12 col-md-4"><div class="card h-100"><div class="card-body"><h2 class="h5">Советы по завариванию</h2><p class="text-body-secondary mb-0">Температура воды и время для каждого чая.</p></div></div></div>
+      </div>
+    </section>
+    <section class="container mb-5" id="popular">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-2 mb-3"><div><p class="text-primary fw-semibold mb-1">КИТАЙСКАЯ КОЛЛЕКЦИЯ</p><h2 class="display-6 fw-semibold mb-0">Популярные сорта</h2></div><a href="catalog.html">Весь каталог</a></div>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/longjing.webp" class="card-img-top product-image" alt="Лунцзин" width="512" height="512">
+              <span class="badge text-bg-primary position-absolute top-0 start-0 m-3">Хит</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Зелёный</span>
+              <h3 class="card-title h4">Лунцзин</h3>
+              <p class="card-text text-body-secondary">Каштан, свежая зелень и мягкая сладость.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>890 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="product.html" aria-label="Подробнее о товаре Лунцзин">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/dahongpao.webp" class="card-img-top product-image" alt="Да Хун Пао" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Улун</span>
+              <h3 class="card-title h4">Да Хун Пао</h3>
+              <p class="card-text text-body-secondary">Печёный орех, карамель и лёгкая дымность.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>1 190 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="dahongpao.html" aria-label="Подробнее о товаре Да Хун Пао">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/puer.webp" class="card-img-top product-image" alt="Шу Пуэр" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Пуэр</span>
+              <h3 class="card-title h4">Шу Пуэр</h3>
+              <p class="card-text text-body-secondary">Тёмный шоколад, орех и древесные ноты.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>990 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="puer.html" aria-label="Подробнее о товаре Шу Пуэр">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="container" id="faq">
+      <h2 class="display-6 mb-3">Частые вопросы</h2>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#answer0" aria-expanded="true" aria-controls="answer0">Как подобрать чай?</button></h3>
+          <div id="answer0" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Лунцзин подойдёт любителям свежего мягкого вкуса, а Шу Пуэр — более насыщенного древесного.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer1" aria-expanded="false" aria-controls="answer1">Как заваривать листовой чай?</button></h3>
+          <div id="answer1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Обычно начинают с 2–3 г на 200 мл воды. Рекомендации по температуре и времени есть в карточках сортов.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer2" aria-expanded="false" aria-controls="answer2">Как хранить чай?</button></h3>
+          <div id="answer2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Держите его в закрытой упаковке вдали от света, влаги и сильных запахов.</div></div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#answer3" aria-expanded="false" aria-controls="answer3">Как оформить заявку?</button></h3>
+          <div id="answer3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Выберите товар и заполните учебную форму. Браузер проверит обязательные поля и покажет подтверждение.</div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="border-top py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <a class="navbar-brand" href="index.html">ЧАЙНАЯ ЛАВКА</a>
+      <nav class="d-flex flex-wrap gap-3" aria-label="Дополнительные ссылки">
+        <a href="index.html#faq">Частые вопросы</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <small class="text-body-secondary">Учебный магазин · КР № 2</small>
+    </div>
+  </footer>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

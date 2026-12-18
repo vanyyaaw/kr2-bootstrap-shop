@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Матча. Учебный магазин чая и чайной посуды.">
+  <title>Матча — Чайная лавка</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <header class="sticky-top border-bottom">
+    <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><span class="brand-mark" aria-hidden="true">茶</span> ЧАЙНАЯ ЛАВКА</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-md-3">
+              <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+              <li class="nav-item"><a class="nav-link active" href="catalog.html">Каталог</a></li>
+              <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+              <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="flex-grow-1">
+    <div class="container py-4">
+      <nav aria-label="Хлебные крошки"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Главная</a></li><li class="breadcrumb-item"><a href="catalog.html">Каталог</a></li><li class="breadcrumb-item active" aria-current="page">Матча</li></ol></nav>
+      <div class="row g-4 g-lg-5">
+        <div class="col-12 col-lg-6"><img src="images/matcha.webp" class="img-fluid rounded-4 w-100" alt="Матча" width="512" height="512"></div>
+        <div class="col-12 col-lg-6">
+          <span class="badge text-bg-primary mb-3">Новинка</span>
+          <h1 class="display-5 fw-bold">Матча</h1>
+          <p class="text-body-secondary">Япония · Удзи</p>
+          <p class="lead">Плотный умами, нежная травянистость.</p>
+          <p class="display-6 fw-bold">1 490 ₽ <small class="fs-6 text-body-secondary">/ 50 г</small></p>
+          <div class="d-flex flex-wrap gap-2 mb-4"><a class="btn btn-primary btn-lg" href="order.html">Оставить заявку</a><a class="btn btn-outline-primary btn-lg" href="catalog.html">В каталог</a></div>
+          <div class="table-responsive">
+            <table class="table table-striped align-middle">
+              <caption class="caption-top fw-semibold text-body">Характеристики</caption>
+              <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+              <tbody><tr><th scope="row">Категория</th><td>Зелёный</td></tr>
+<tr><th scope="row">Происхождение</th><td>Япония · Удзи</td></tr>
+<tr><th scope="row">Вес</th><td>50 г</td></tr>
+<tr><th scope="row">Температура воды</th><td>75–80 °C</td></tr>
+<tr><th scope="row">Приготовление</th><td>Взбить венчиком</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="border-top py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <a class="navbar-brand" href="index.html">ЧАЙНАЯ ЛАВКА</a>
+      <nav class="d-flex flex-wrap gap-3" aria-label="Дополнительные ссылки">
+        <a href="index.html#faq">Частые вопросы</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <small class="text-body-secondary">Учебный магазин · КР № 2</small>
+    </div>
+  </footer>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

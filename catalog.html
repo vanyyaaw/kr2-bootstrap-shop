@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ru" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Каталог. Учебный магазин чая и чайной посуды.">
+  <title>Каталог — Чайная лавка</title>
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <header class="sticky-top border-bottom">
+    <nav class="navbar navbar-expand-md py-3" aria-label="Основное меню">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html"><span class="brand-mark" aria-hidden="true">茶</span> ЧАЙНАЯ ЛАВКА</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-md-3">
+              <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+              <li class="nav-item"><a class="nav-link active" href="catalog.html" aria-current="page">Каталог</a></li>
+              <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+              <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main class="flex-grow-1">
+    <div class="container py-4">
+      <nav aria-label="Хлебные крошки"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Главная</a></li><li class="breadcrumb-item active" aria-current="page">Каталог</li></ol></nav>
+      <h1 class="display-5 fw-bold">Каталог чая и посуды</h1>
+      <p class="text-body-secondary lead">14 сортов из Китая, Японии и Индии и три позиции посуды.</p>
+      <nav class="d-flex flex-wrap gap-2 my-4" aria-label="Категории товаров"><a href="#green" class="btn btn-outline-secondary btn-sm">Зелёный чай</a>
+<a href="#oolong" class="btn btn-outline-secondary btn-sm">Улуны</a>
+<a href="#puer-group" class="btn btn-outline-secondary btn-sm">Пуэры</a>
+<a href="#white" class="btn btn-outline-secondary btn-sm">Белый чай</a>
+<a href="#red" class="btn btn-outline-secondary btn-sm">Красный чай</a>
+<a href="#black" class="btn btn-outline-secondary btn-sm">Чёрный чай</a>
+<a href="#teaware" class="btn btn-outline-secondary btn-sm">Чайная посуда</a></nav>
+          <section id="green" class="mb-5">
+      <h2 class="h3 mb-3">Зелёный чай</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/longjing.webp" class="card-img-top product-image" alt="Лунцзин" width="512" height="512">
+              <span class="badge text-bg-primary position-absolute top-0 start-0 m-3">Хит</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Зелёный</span>
+              <h3 class="card-title h4">Лунцзин</h3>
+              <p class="card-text text-body-secondary">Каштан, свежая зелень и мягкая сладость.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>890 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="product.html" aria-label="Подробнее о товаре Лунцзин">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/matcha.webp" class="card-img-top product-image" alt="Матча" width="512" height="512">
+              <span class="badge text-bg-primary position-absolute top-0 start-0 m-3">Новинка</span>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Зелёный</span>
+              <h3 class="card-title h4">Матча</h3>
+              <p class="card-text text-body-secondary">Плотный умами, нежная травянистость.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>1 490 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="matcha.html" aria-label="Подробнее о товаре Матча">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/jasmine.webp" class="card-img-top product-image" alt="Моли Хуа Ча" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Зелёный</span>
+              <h3 class="card-title h4">Моли Хуа Ча</h3>
+              <p class="card-text text-body-secondary">Свежий зелёный чай с ароматом жасмина.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>850 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="jasmine.html" aria-label="Подробнее о товаре Моли Хуа Ча">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/sencha.webp" class="card-img-top product-image" alt="Сэнтя" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Зелёный</span>
+              <h3 class="card-title h4">Сэнтя</h3>
+              <p class="card-text text-body-secondary">Свежая зелень, морские ноты и лёгкий умами.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>990 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="sencha.html" aria-label="Подробнее о товаре Сэнтя">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="oolong" class="mb-5">
+      <h2 class="h3 mb-3">Улуны</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/dahongpao.webp" class="card-img-top product-image" alt="Да Хун Пао" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Улун</span>
+              <h3 class="card-title h4">Да Хун Пао</h3>
+              <p class="card-text text-body-secondary">Печёный орех, карамель и лёгкая дымность.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>1 190 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="dahongpao.html" aria-label="Подробнее о товаре Да Хун Пао">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/tieguanyin.webp" class="card-img-top product-image" alt="Те Гуань Инь" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Улун</span>
+              <h3 class="card-title h4">Те Гуань Инь</h3>
+              <p class="card-text text-body-secondary">Сирень, сливочная мягкость и лёгкая сладость.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>1 090 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="tieguanyin.html" aria-label="Подробнее о товаре Те Гуань Инь">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/rougui.webp" class="card-img-top product-image" alt="Жоу Гуй" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Улун</span>
+              <h3 class="card-title h4">Жоу Гуй</h3>
+              <p class="card-text text-body-secondary">Пряный настой с коричными и минеральными нотами.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>1 590 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="rougui.html" aria-label="Подробнее о товаре Жоу Гуй">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="puer-group" class="mb-5">
+      <h2 class="h3 mb-3">Пуэры</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/puer.webp" class="card-img-top product-image" alt="Шу Пуэр" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Пуэр</span>
+              <h3 class="card-title h4">Шу Пуэр</h3>
+              <p class="card-text text-body-secondary">Тёмный шоколад, орех и древесные ноты.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>990 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="puer.html" aria-label="Подробнее о товаре Шу Пуэр">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/sheng.webp" class="card-img-top product-image" alt="Шэн Пуэр" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Пуэр</span>
+              <h3 class="card-title h4">Шэн Пуэр</h3>
+              <p class="card-text text-body-secondary">Свежая травянистость и фруктовое послевкусие.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>1 290 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="sheng.html" aria-label="Подробнее о товаре Шэн Пуэр">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="white" class="mb-5">
+      <h2 class="h3 mb-3">Белый чай</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/silver-needle.webp" class="card-img-top product-image" alt="Бай Хао Инь Чжэнь" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Белый</span>
+              <h3 class="card-title h4">Бай Хао Инь Чжэнь</h3>
+              <p class="card-text text-body-secondary">Нежный настой с нотами дыни, сена и мёда.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>1 390 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="silver-needle.html" aria-label="Подробнее о товаре Бай Хао Инь Чжэнь">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/white-peony.webp" class="card-img-top product-image" alt="Бай Му Дань" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Белый</span>
+              <h3 class="card-title h4">Бай Му Дань</h3>
+              <p class="card-text text-body-secondary">Цветочный настой с нотами груши и мёда.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>990 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="white-peony.html" aria-label="Подробнее о товаре Бай Му Дань">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="red" class="mb-5">
+      <h2 class="h3 mb-3">Красный чай</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/dianhong.webp" class="card-img-top product-image" alt="Дянь Хун" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Красный</span>
+              <h3 class="card-title h4">Дянь Хун</h3>
+              <p class="card-text text-body-secondary">Солод, какао и сухофрукты.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>890 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="dianhong.html" aria-label="Подробнее о товаре Дянь Хун">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="black" class="mb-5">
+      <h2 class="h3 mb-3">Чёрный чай</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/darjeeling.webp" class="card-img-top product-image" alt="Дарджилинг" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Чёрный</span>
+              <h3 class="card-title h4">Дарджилинг</h3>
+              <p class="card-text text-body-secondary">Мускат, цветы и деликатная терпкость.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>790 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="darjeeling.html" aria-label="Подробнее о товаре Дарджилинг">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/assam.webp" class="card-img-top product-image" alt="Ассам" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Чёрный</span>
+              <h3 class="card-title h4">Ассам</h3>
+              <p class="card-text text-body-secondary">Крепкий солодовый настой с нотами сухофруктов.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>750 ₽</strong> <small class="text-body-secondary">/ 50 г</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="assam.html" aria-label="Подробнее о товаре Ассам">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="teaware" class="mb-5">
+      <h2 class="h3 mb-3">Чайная посуда</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/yixing.webp" class="card-img-top product-image" alt="Исинский чайник" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Посуда</span>
+              <h3 class="card-title h4">Исинский чайник</h3>
+              <p class="card-text text-body-secondary">Небольшой чайник из неглазурованной глины для заваривания проливами.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>3 490 ₽</strong> <small class="text-body-secondary">/ 1 шт.</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="yixing.html" aria-label="Подробнее о товаре Исинский чайник">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/gaiwan.webp" class="card-img-top product-image" alt="Фарфоровая гайвань" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Посуда</span>
+              <h3 class="card-title h4">Фарфоровая гайвань</h3>
+              <p class="card-text text-body-secondary">Чаша с крышкой и блюдцем для коротких проливов.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>1 490 ₽</strong> <small class="text-body-secondary">/ 1 шт.</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="gaiwan.html" aria-label="Подробнее о товаре Фарфоровая гайвань">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="col">
+          <article class="card h-100 product-card">
+            <div class="position-relative overflow-hidden rounded-top">
+              <img src="images/cups.webp" class="card-img-top product-image" alt="Пиалы из селадона" width="512" height="512">
+              
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge text-bg-secondary align-self-start mb-2">Посуда</span>
+              <h3 class="card-title h4">Пиалы из селадона</h3>
+              <p class="card-text text-body-secondary">Две небольшие глазурованные пиалы для чайной пары.</p>
+              <div class="mt-auto d-flex justify-content-between align-items-center flex-wrap gap-2">
+                <div><strong>1 290 ₽</strong> <small class="text-body-secondary">/ 2 шт.</small></div>
+                <a class="btn btn-outline-primary btn-sm" href="cups.html" aria-label="Подробнее о товаре Пиалы из селадона">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    </div>
+  </main>
+  <footer class="border-top py-4 mt-5">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <a class="navbar-brand" href="index.html">ЧАЙНАЯ ЛАВКА</a>
+      <nav class="d-flex flex-wrap gap-3" aria-label="Дополнительные ссылки">
+        <a href="index.html#faq">Частые вопросы</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+      <small class="text-body-secondary">Учебный магазин · КР № 2</small>
+    </div>
+  </footer>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
