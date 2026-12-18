@@ -29,9 +29,7 @@
 | `vendor/bootstrap/` | Локальные файлы Bootstrap CSS, JS Bundle и лицензия. |
 | `.gitignore` | Исключения для временных файлов. |
 
-## Bootstrap
 
-Bootstrap 5.3.8 подключён локально из `vendor/bootstrap/`. Используются `bootstrap.min.css`, `bootstrap.bundle.min.js` и собственный `custom.css`.
 
 Компоненты: `navbar`, `card`, `btn`, `badge`, `alert`, `modal`, `form-control`, `form-select`, `input-group`, `form-check`, `accordion`, `breadcrumb`, `table`. Сетка: `container`, `row`, `col-*`, `g-*`.
 
