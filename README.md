@@ -33,4 +33,4 @@
 
 Компоненты: `navbar`, `card`, `btn`, `badge`, `alert`, `modal`, `form-control`, `form-select`, `input-group`, `form-check`, `accordion`, `breadcrumb`, `table`. Сетка: `container`, `row`, `col-*`, `g-*`.
 
-Самостоятельные доработки: локальное подключение Bootstrap, расширенный каталог, отдельные карточки товаров, FAQ, контакты, адаптивная сетка и фирменное оформление.
+
